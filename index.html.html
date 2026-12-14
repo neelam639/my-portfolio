@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Marketing Portfolio — SEO, social media marketing, Google Ads and content strategy.">
+  <title>Digital Marketing Portfolio | Your Name</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#eef2ff;--muted:#a9b4cc;--accent:#8b5cf6;--accent2:#22d3ee;--line:rgba(255,255,255,.10)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at 85% 10%,rgba(139,92,246,.16),transparent 28%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+    .logo{font-weight:800;letter-spacing:.3px}.logo span{color:var(--accent2)}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:.93rem;color:var(--muted)}
+    .navlinks a:hover{color:white}
+    .hero{padding:95px 0 75px;display:grid;grid-template-columns:1.35fr .8fr;gap:50px;align-items:center}
+    .eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.08;margin:16px 0}
+    h1 span,.gradient{background:linear-gradient(90deg,#a78bfa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:1.1rem;max-width:650px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(100deg,var(--accent),#6366f1);border:0}
+    .btn:hover{transform:translateY(-2px)}
+    .hero-card{background:linear-gradient(145deg,rgba(139,92,246,.18),rgba(34,211,238,.08));border:1px solid var(--line);border-radius:24px;padding:30px;text-align:center}
+    .avatar{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:linear-gradient(135deg,#8b5cf6,#22d3ee);font-size:3rem;font-weight:900;color:#08101f}
+    .hero-card p{color:var(--muted)}
+    section{padding:65px 0}
+    .section-title{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:12px}
+    .section-intro{color:var(--muted);max-width:720px;margin-bottom:30px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:18px}
+    .card h3{margin-bottom:10px}.card p,.card li{color:var(--muted)}
+    .skill{display:inline-block;margin:6px 6px 0 0;padding:8px 12px;border-radius:999px;background:rgba(139,92,246,.13);border:1px solid rgba(139,92,246,.28);font-size:.9rem}
+    .project-tag{color:var(--accent2);font-size:.8rem;font-weight:700}
+    .timeline{border-left:2px solid rgba(139,92,246,.5);padding-left:22px}
+    .timeline .card{margin-bottom:18px;position:relative}
+    .timeline .card:before{content:"";position:absolute;left:-30px;top:28px;width:12px;height:12px;border-radius:50%;background:var(--accent2)}
+    .contact-box{background:linear-gradient(135deg,rgba(139,92,246,.18),rgba(34,211,238,.08));border:1px solid var(--line);border-radius:22px;padding:32px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center}
+    .small{font-size:.88rem;color:var(--muted)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.grid{grid-template-columns:1fr 1fr}.navlinks{gap:12px}}
+    @media(max-width:560px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{font-size:.85rem}.grid{grid-template-columns:1fr}.hero-card{max-width:420px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">YOUR<span>NAME</span>.</a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container hero" id="home">
+    <div>
+      <p class="eyebrow">Digital Marketing Portfolio</p>
+      <h1>Hi, I'm <span>Your Name</span><br>Digital Marketer</h1>
+      <p class="lead">I’m passionate about helping brands grow online through SEO, social media, content strategy and performance marketing. I enjoy learning, testing ideas and turning insights into meaningful results.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore My Projects ↗</a>
+        <a class="btn" href="#contact">Let's Connect</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar">YN</div>
+      <h2>Your Name</h2>
+      <p>Digital Marketing | SEO | Social Media</p>
+      <p class="small" style="margin-top:12px">BCA Graduate · Digital Marketing Course</p>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <p class="eyebrow">A little about me</p>
+      <h2 class="section-title">About <span class="gradient">Me</span></h2>
+      <p class="section-intro">I’m a BCA graduate and digital marketing learner with a strong interest in SEO, paid advertising and social media marketing. I bring communication and business experience, curiosity, and a practical, data-aware approach to marketing.</p>
+      <div class="grid">
+        <article class="card"><h3>🎯 My Focus</h3><p>Creating useful content, improving online visibility and understanding customer intent.</p></article>
+        <article class="card"><h3>📈 My Approach</h3><p>Research, plan, test, measure and refine—rather than relying on guesswork.</p></article>
+        <article class="card"><h3>🌱 Currently Growing</h3><p>Building hands-on projects and strengthening analytics, campaign planning and optimization skills.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <p class="eyebrow">What I work with</p>
+      <h2 class="section-title">My <span class="gradient">Skills</span></h2>
+      <p class="section-intro">Add or remove skills to accurately reflect your knowledge and practical experience.</p>
+      <div class="card">
+        <span class="skill">SEO</span><span class="skill">Keyword Research</span><span class="skill">Google Ads</span>
+        <span class="skill">Meta Ads</span><span class="skill">Social Media Marketing</span><span class="skill">Content Planning</span>
+        <span class="skill">Email Marketing</span><span class="skill">Google Analytics (learning)</span><span class="skill">Excel</span>
+        <span class="skill">HTML & CSS</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="section-title">Featured <span class="gradient">Projects</span></h2>
+      <p class="section-intro">Use these as project templates. Clearly label practice/case-study work and replace the sample descriptions with your own deliverables and findings.</p>
+      <div class="grid">
+        <article class="card">
+          <p class="project-tag">SEO · PRACTICE CASE STUDY</p><h3>Website SEO Audit</h3>
+          <p>Reviewed page titles, meta descriptions, headings, content relevance, internal links and technical SEO opportunities.</p>
+          <p class="small" style="margin-top:12px"><strong>Deliverable:</strong> Audit checklist + prioritized recommendations.</p>
+        </article>
+        <article class="card">
+          <p class="project-tag">SOCIAL MEDIA · CONTENT</p><h3>30-Day Content Plan</h3>
+          <p>Outlined content pillars, post formats, captions, calls-to-action and a monthly publishing calendar for a B2B brand.</p>
+          <p class="small" style="margin-top:12px"><strong>Deliverable:</strong> Calendar + sample creatives.</p>
+        </article>
+        <article class="card">
+          <p class="project-tag">PAID ADS · CAMPAIGN PLAN</p><h3>Google Ads Strategy</h3>
+          <p>Drafted campaign objectives, keyword groups, sample ad copy, budget assumptions and conversion measurement.</p>
+          <p class="small" style="margin-top:12px"><strong>Deliverable:</strong> Campaign structure + sample ads.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <p class="eyebrow">My journey</p>
+      <h2 class="section-title">Experience & <span class="gradient">Education</span></h2>
+      <div class="timeline">
+        <article class="card"><h3>Business Executive · Lincoln Pharmaceuticals Ltd.</h3><p class="small">1 year experience — add your exact dates</p><p>Worked in a business-facing role and developed professional communication, coordination and customer-oriented skills. Edit this summary to match your actual responsibilities.</p></article>
+        <article class="card"><h3>Digital Marketing Course · Tech Access Learning</h3><p class="small">Course completed</p><p>Training in SEO, social media, Google Ads, Meta Ads and email marketing. Add course dates or certificate link if available.</p></article>
+        <article class="card"><h3>Bachelor of Computer Applications (BCA)</h3><p class="small">Integral University, Lucknow</p><p>Academic foundation in computer applications and technology.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <p class="eyebrow">Have an opportunity?</p>
+        <h2 class="section-title">Let's <span class="gradient">Connect</span></h2>
+        <p class="section-intro">I’m interested in digital marketing opportunities, collaborations and learning from marketing professionals.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:your.email@example.com">Email Me</a>
+          <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+          <a class="btn" href="resume.pdf" download>Download Resume</a>
+        </div>
+        <p class="small" style="margin-top:18px">Replace the sample email, LinkedIn URL and resume file with your own details before publishing.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">© <span id="year"></span> Your Name · Digital Marketing Portfolio</div></footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
